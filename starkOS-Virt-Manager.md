@@ -1,6 +1,6 @@
 Instalación de Qemu & Virt Manager en starkOS GNU/Linux (SysV init).
 
-$ sudo scratch install qemu virt-manager libvirt libvirt-glib python3-libvirt-python python3-certifi openbsd-netcat dnsmasq iptables nftables
+$ sudo stark install qemu virt-manager libvirt libvirt-glib python3-libvirt-python python3-certifi openbsd-netcat dnsmasq iptables nftables
 
 $ modprobe kvm-<your CPU>  (For AMD use kvm-amd & for Intel use kvm-intel )
 
